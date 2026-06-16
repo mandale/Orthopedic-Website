@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>Dr. Michael Anderson | Orthopedic Surgeon</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+  --black:#0a0a0a;
+  --white:#ffffff;
+  --bone:#f6f4ef;
+  --gray:#777;
+  --accent:#0f2744;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Inter, sans-serif;
+  color:var(--black);
+  background:var(--white);
+}
+
+/* NAV */
+
+nav{
+  position:fixed;
+  width:100%;
+  top:0;
+  left:0;
+  padding:20px 6%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:rgba(255,255,255,0.7);
+  backdrop-filter:blur(14px);
+  z-index:10;
+}
+
+nav .logo{
+  font-weight:600;
+  letter-spacing:-0.02em;
+}
+
+nav a{
+  margin-left:24px;
+  text-decoration:none;
+  color:#333;
+  font-size:14px;
+}
+
+/* HERO */
+
+.hero{
+  height:100vh;
+  display:flex;
+  align-items:center;
+  padding:0 6%;
+  background:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.55)),
+    url("https://images.unsplash.com/photo-1580281658628-0a8b8b7c1f2b?auto=format&fit=crop&w=1800&q=80");
+  background-size:cover;
+  background-position:center;
+  color:white;
+}
+
+.hero-content{
+  max-width:800px;
+}
+
+.hero-eyebrow{
+  letter-spacing:0.25em;
+  text-transform:uppercase;
+  font-size:12px;
+  opacity:0.8;
+  margin-bottom:20px;
+}
+
+.hero h1{
+  font-size:clamp(3rem,6vw,5.5rem);
+  line-height:1;
+  letter-spacing:-0.04em;
+}
+
+.hero p{
+  margin-top:20px;
+  font-size:18px;
+  opacity:0.85;
+  max-width:600px;
+}
+
+.hero-buttons{
+  margin-top:30px;
+  display:flex;
+  gap:14px;
+}
+
+.btn{
+  padding:14px 22px;
+  border-radius:999px;
+  border:none;
+  cursor:pointer;
+  font-weight:500;
+}
+
+.btn-primary{
+  background:white;
+  color:black;
+}
+
+.btn-secondary{
+  background:transparent;
+  border:1px solid rgba(255,255,255,0.4);
+  color:white;
+}
+
+/* STATS */
+
+.stats{
+  background:#0a0a0a;
+  color:white;
+  padding:100px 6%;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:40px;
+}
+
+.stat h2{
+  font-size:48px;
+  letter-spacing:-0.03em;
+}
+
+.stat p{
+  opacity:0.7;
+  margin-top:8px;
+}
+
+/* WHY #1 */
+
+.why{
+  padding:140px 6%;
+}
+
+.why-header{
+  max-width:900px;
+  margin-bottom:80px;
+}
+
+.why-header h2{
+  font-size:clamp(2.5rem,5vw,4.5rem);
+  letter-spacing:-0.03em;
+}
+
+.why-header p{
+  margin-top:16px;
+  color:var(--gray);
+  font-size:18px;
+}
+
+.proof{
+  display:grid;
+  gap:60px;
+}
+
+.proof-item{
+  display:grid;
+  grid-template-columns:120px 1fr;
+  gap:40px;
+  align-items:start;
+  border-top:1px solid #eee;
+  padding-top:40px;
+}
+
+.proof-number{
+  font-size:64px;
+  font-weight:600;
+}
+
+.proof-item h3{
+  font-size:22px;
+  margin-bottom:8px;
+}
+
+.proof-item p{
+  color:var(--gray);
+  line-height:1.6;
+}
+
+/* RESEARCH */
+
+.research{
+  background:var(--bone);
+  padding:140px 6%;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:80px;
+  align-items:center;
+}
+
+.research h2{
+  font-size:clamp(2.5rem,5vw,4rem);
+  letter-spacing:-0.03em;
+}
+
+.research p{
+  margin-top:16px;
+  color:var(--gray);
+  font-size:18px;
+}
+
+.research-img{
+  height:500px;
+  border-radius:20px;
+  background:
+    url("https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1600&q=80");
+  background-size:cover;
+  background-position:center;
+}
+
+/* MOVEMENT */
+
+.movement{
+  padding:140px 6%;
+  background:#0a0a0a;
+  color:white;
+  text-align:center;
+}
+
+.movement h2{
+  font-size:clamp(3rem,6vw,6rem);
+  letter-spacing:-0.04em;
+  margin-bottom:60px;
+}
+
+.words{
+  display:flex;
+  flex-direction:column;
+  gap:60px;
+  font-size:48px;
+  opacity:0.9;
+}
+
+/* CTA */
+
+.cta{
+  padding:160px 6%;
+  text-align:center;
+}
+
+.cta h2{
+  font-size:clamp(2.5rem,5vw,4rem);
+}
+
+.cta p{
+  margin-top:20px;
+  color:var(--gray);
+  font-size:18px;
+}
+
+.cta button{
+  margin-top:30px;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+  .stats{
+    grid-template-columns:1fr 1fr;
+  }
+
+  .research{
+    grid-template-columns:1fr;
+  }
+
+  .proof-item{
+    grid-template-columns:1fr;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">Dr. Michael Anderson</div>
+  <div>
+    <a href="#">About</a>
+    <a href="#">Treatments</a>
+    <a href="#">Outcomes</a>
+    <a href="#">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-eyebrow">Orthopedic Surgeon</div>
+    <h1>Helping You Return to the Life You Love</h1>
+    <p>
+      Board-certified orthopedic surgeon specializing in sports medicine,
+      knee, and shoulder restoration.
+    </p>
+
+    <div class="hero-buttons">
+      <button class="btn btn-primary">Request Consultation</button>
+      <button class="btn btn-secondary">Meet Dr. Anderson</button>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="stat">
+    <h2>15+</h2>
+    <p>Years Experience</p>
+  </div>
+  <div class="stat">
+    <h2>5,000+</h2>
+    <p>Procedures Performed</p>
+  </div>
+  <div class="stat">
+    <h2>Board</h2>
+    <p>Certified Orthopedic Surgeon</p>
+  </div>
+  <div class="stat">
+    <h2>Sports</h2>
+    <p>Medicine Fellowship Trained</p>
+  </div>
+</section>
+
+<!-- WHY #1 -->
+<section class="why">
+  <div class="why-header">
+    <h2>Precision Care. Proven Outcomes.</h2>
+    <p>
+      Every treatment is designed to restore movement, reduce pain,
+      and return patients to full activity.
+    </p>
+  </div>
+
+  <div class="proof">
+    <div class="proof-item">
+      <div class="proof-number">01</div>
+      <div>
+        <h3>Personalized Treatment Plans</h3>
+        <p>No two injuries are the same. Every plan is tailored to the patient’s lifestyle and goals.</p>
+      </div>
+    </div>
+
+    <div class="proof-item">
+      <div class="proof-number">02</div>
+      <div>
+        <h3>Minimally Invasive Techniques</h3>
+        <p>Modern surgical approaches designed to reduce recovery time and improve outcomes.</p>
+      </div>
+    </div>
+
+    <div class="proof-item">
+      <div class="proof-number">03</div>
+      <div>
+        <h3>Return to Activity Focus</h3>
+        <p>Care designed not just to heal injuries, but to restore full physical performance.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESEARCH -->
+<section class="research">
+  <div>
+    <h2>Advancing Orthopedic Innovation</h2>
+    <p>
+      Continuous research and surgical refinement to improve patient outcomes
+      across sports medicine and joint preservation.
+    </p>
+  </div>
+
+  <div class="research-img"></div>
+</section>
+
+<!-- MOVEMENT -->
+<section class="movement">
+  <h2>Movement Matters</h2>
+
+  <div class="words">
+    <div>Move</div>
+    <div>Run</div>
+    <div>Compete</div>
+    <div>Live</div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <h2>Take the First Step Toward Recovery</h2>
+  <p>Schedule a consultation with Dr. Michael Anderson today.</p>
+  <button class="btn btn-primary">Request Appointment</button>
+</section>
+
+</body>
+</html>
